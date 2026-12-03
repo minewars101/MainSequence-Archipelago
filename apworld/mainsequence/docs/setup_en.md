@@ -10,6 +10,14 @@ goal is to research every node.
 November 2026) and Archipelago 0.6.8 or newer. Single-player only: do not use
 it in co-op.
 
+## Early Access warning
+
+Main Sequence is still in Early Access and development is ongoing. Game
+updates are expected to break compatibility with this mod; after an update,
+it may stop working until a compatible mod release is available. This release
+targets Steam build 27062169. Check for a compatible release before updating
+the game, and back up your saves before installing or updating the mod.
+
 ## What is in the release
 
 | File | For | What it is |

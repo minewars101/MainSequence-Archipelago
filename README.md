@@ -24,6 +24,13 @@ assistant. See [DISCLOSURE.md](DISCLOSURE.md) for a full listed disclosure.
 **Status:** version 0.2.0, in playtesting. Every feature was tested in game in
 single player; a full multiworld playthrough is still to come.
 
+## Early Access warning
+
+Main Sequence is still in Early Access and is actively changing. Game updates
+are expected to break compatibility with this mod; a game update may make it
+stop working until the mod is updated. Check for a compatible release before updating the game, and back
+up your saves before installing or updating the mod.
+
 ## What it does
 
 - Locations: every research node (84), and optionally every trader
@@ -56,7 +63,7 @@ contains `mainsequence.apworld`, the mod zip (UE4SS included),
    `Archipelago\custom_worlds\`).
 2. Extract the mod zip into
    `<Main Sequence>\Windows\MainSequence\Binaries\Win64\`.
-3. Edit `Main Sequence.yaml`, generate locally, and host (custom worlds
+3. Edit `Main Sequence.yaml` or modify the optiosn from teh archipelligo launcher, generate locally, and host (custom worlds
    cannot be generated on archipelago.gg, but the result can be uploaded
    there).
 4. Start the **Main Sequence Client** from the Launcher, connect, and start
