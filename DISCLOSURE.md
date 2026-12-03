@@ -27,8 +27,7 @@ design decisions, and tested it in game.
 
 ## How much human review was done?
 
-- [Author: answer honestly. For example: "I have not reviewed the code line
-  by line", or "I read and understand world.py and options.py".]
+- "I have  reviewed the code line by line for a better understanding of what was written and to learn how to do this on my own in the future. I understand all of the code and concepts."
 - Testing: the automated tests pass (37 tests, including Archipelago's own
   generic world and website tests, a mock test of the Lua mod, and an
   end-to-end test with a real Archipelago server). The author

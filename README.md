@@ -1,3 +1,5 @@
+I Wanted to see if I could create an Archipelago mod for this game but have made anything like this in the past so I am using this as a learning opportunity for me to both create archipellago mods and get a better understanding on how AI can be used for future development. Having a fun time so far!
+
 # Main Sequence for Archipelago
 
 An [Archipelago](https://archipelago.gg) multiworld randomizer for
@@ -17,8 +19,7 @@ It has two parts:
   the client through files in the game's Saved folder.
 
 **AI usage:** this project was built with heavy use of an AI coding
-assistant. See [DISCLOSURE.md](DISCLOSURE.md) for what the AI did and what
-the author did, and for third-party credits.
+assistant. See [DISCLOSURE.md](DISCLOSURE.md) for a full listed disclosure.
 
 **Status:** version 0.2.0, in playtesting. Every feature was tested in game in
 single player; a full multiworld playthrough is still to come.
