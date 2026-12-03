@@ -153,8 +153,12 @@ prefixed `[MainSequenceAP]`.
    - `MainSequenceAP-mod-<version>.zip`, UE4SS plus the bridge, to extract
      into `Win64`;
    - `SETUP.md`, `DISCLOSURE.md` and `LICENSE.txt`.
-3. Create a GitHub release and attach the `.apworld`, the mod zip and the
-   YAML.
+3. Create a GitHub draft release targeting the branch commit you want to
+   release. Use a `v<version>` tag, mark it as a pre-release while it is in
+   playtesting, and attach the combined `MainSequenceAP-<version>.zip` plus
+   the standalone `.apworld`, mod zip and YAML. Keep it as a draft until the
+   release description and downloads are reviewed; publishing creates the
+   tag and makes the downloads public.
 
 ## Pitfalls
 
