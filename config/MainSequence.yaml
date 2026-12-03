@@ -1,0 +1,5 @@
+# Player options for a local Main Sequence test seed (used by scripts/play-local.ps1).
+name: MSPlayer
+game: Main Sequence
+Main Sequence:
+  goal: research_all
