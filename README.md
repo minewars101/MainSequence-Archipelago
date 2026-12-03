@@ -63,7 +63,8 @@ contains `mainsequence.apworld`, the mod zip (UE4SS included),
    `Archipelago\custom_worlds\`).
 2. Extract the mod zip into
    `<Main Sequence>\Windows\MainSequence\Binaries\Win64\`.
-3. Edit `Main Sequence.yaml` or modify the optiosn from teh archipelligo launcher, generate locally, and host (custom worlds
+3. Edit `Main Sequence.yaml` or modify the options in the Archipelago
+   Launcher, generate locally, and host (custom worlds
    cannot be generated on archipelago.gg, but the result can be uploaded
    there).
 4. Start the **Main Sequence Client** from the Launcher, connect, and start
