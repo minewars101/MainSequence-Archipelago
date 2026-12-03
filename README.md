@@ -3,7 +3,7 @@ I Wanted to see if I could create an Archipelago mod for this game but have made
 # Main Sequence for Archipelago
 
 An [Archipelago](https://archipelago.gg) multiworld randomizer for
-[Main Sequence](https://store.steampowered.com/search/?term=Main%20Sequence)
+[Main Sequence](https://store.steampowered.com/app/2487190/Main_Sequence/)
 (Steam, Windows), a space factory-builder in Early Access. The research tree
 is shuffled into the multiworld: researching a node sends a check, and each
 technology's rewards (buildings, recipes, ship blocks) arrive only when its
